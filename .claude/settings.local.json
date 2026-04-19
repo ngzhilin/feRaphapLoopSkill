@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(npm run:*)",
+      "Bash(node:*)",
+      "Bash(npx tsc:*)",
+      "Bash(git reset:*)",
+      "Bash(npm test:*)",
+      "Bash(mkdir -p /c/Users/24489/.claude/skills/ralph-loop)",
+      "Bash(cp -r D:\\\\aiPractice\\\\ralphLoop\\\\skills\\\\* /c/Users/24489/.claude/skills/ralph-loop/)",
+      "Bash(cp -r D:\\\\aiPractice\\\\ralphLoop\\\\dist /c/Users/24489/.claude/skills/ralph-loop/)",
+      "Bash(cp /d/aiPractice/ralphLoop/skills/ralph-loop.json /c/Users/24489/.claude/skills/ralph-loop/)",
+      "Bash(cp -r /d/aiPractice/ralphLoop/dist /c/Users/24489/.claude/skills/ralph-loop/)",
+      "Bash(git rebase:*)",
+      "Bash(git stash:*)",
+      "Bash(git checkout:*)"
+    ]
+  }
+}

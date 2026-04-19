@@ -1,0 +1,29 @@
+{
+  "name": "ralph-loop",
+  "description": "Ralph Loop - Markdown state machine workflow for AI-driven frontend development",
+  "displayName": "Ralph Loop",
+  "category": "workflow",
+  "entrypoint": "dist/skill/index.js",
+  "commands": [
+    {
+      "name": "start",
+      "description": "Start a new Ralph Loop project"
+    },
+    {
+      "name": "status",
+      "description": "Show current workflow status"
+    },
+    {
+      "name": "verify",
+      "description": "Run verification hooks"
+    },
+    {
+      "name": "next",
+      "description": "Advance to next stage"
+    },
+    {
+      "name": "continue",
+      "description": "Auto: verify → advance to next stage (full automatic)"
+    }
+  ]
+}
